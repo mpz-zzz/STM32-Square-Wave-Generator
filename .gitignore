@@ -1,0 +1,13 @@
+Firmware/Debug/
+Firmware/Release/
+**/Objects/
+**/Listings/
+*.uvguix.*
+*.uvoptx
+*.dbgconf
+*.bak
+*.log
+~$*
+.vscode/
+.DS_Store
+Thumbs.db
